@@ -1,11 +1,12 @@
 <div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=1500&pause=750&color=3776AB&center=true&vCenter=true&width=435&lines=Hello+World!;I'm+Alexandre;Backend+Developer;Student+at+UTFPR" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=1500&pause=750&color=3776AB&center=true&vCenter=true&width=435&lines=Hello+World!;I'm+Alexandre;Backend+Developer;Student+at+UTFPR;Working+at+FKN" alt="Typing SVG" />
 </div>
 
 <div align="center">
     <h3>👋 About Me</h3>
     <p>I'm a backend developer, currently studying <b>Information Systems</b> at UTFPR - Curitiba.</p>
-    <p>I love learning new things and starting new projects!</p>
+    <p>I also work at FKN Sistemas Corporativos.</p>
+    <p>I enjoy learning new technologies and building projects!</p>
 </div>
 
 ---
@@ -28,6 +29,7 @@
     <img src="https://img.shields.io/badge/RestAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white" />
     <img src="https://img.shields.io/badge/RabbitMQ-1793D1?style=for-the-badge&logo=rabbitmq&logoColor=white" />
     <img src="https://img.shields.io/badge/GraphQL-009485?style=for-the-badge&logo=graphql&logoColor=white" />
+    <img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge" alt="gRPC" />
     <p><b>🧪 Testing & Automation</b></p>
     <img src="https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" />
     <p><b>🖥️ Systems</b></p>
@@ -44,12 +46,12 @@
 <div align="center">
     <h3>📊 GitHub Analytics</h3>
     <a href="https://github.com/AleMenon">
-        <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=AleMenon&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-        <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AleMenon&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+        <img height="160" src="https://github-stats-extended.vercel.app/api?username=AleMenon&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true"/>
+        <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AleMenon&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
     </a>
 </div>
 
-<br/>
+---
 
 <div align="center">
     <h3>📫 Contact Me</h3>
